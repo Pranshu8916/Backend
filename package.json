@@ -1,0 +1,17 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "doing backecnd",
+  "keywords": [
+    "javascript",
+    "backend",
+    "me"
+  ],
+  "license": "ISC",
+  "author": "Pranshu",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
